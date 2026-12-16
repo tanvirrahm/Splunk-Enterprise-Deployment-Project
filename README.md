@@ -32,7 +32,7 @@ Three universal forwarders send data to a single indexer. The setup aims for eff
 ## Skills and Experience Gained
 - VM management and Splunk-specific configurations.
 - Problem-solving for network and software integration.
-- Mastery in Splunk data indexing and visualization.
+- Hands-on experience with Splunk data indexing and visualization.
 
 ## Attachments
-Include screenshots and PDFs documenting the setup and outcomes.
+- [`splunk_lab.pdf`](splunk_lab.pdf) — full lab write-up with setup screenshots.
